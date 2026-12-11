@@ -1,0 +1,7 @@
+#include <iostream>
+
+int main() {
+    std::cout << "Sona, Loshara!" << std::endl;
+    std::cout << "111" << std::endl;
+    return 0 ;
+}
