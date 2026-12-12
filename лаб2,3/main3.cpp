@@ -1,20 +1,9 @@
+//Вывести значение i-го бита числа x (0<x<10^9).
 #include <iostream>
-using namespace std;
 
-int main()
-{
-    int x, i;
-    int bit;
-
-    cout « "Введите число x: ";
-    cin » x;
-
-    cout « "Введите номер бита i: ";
-    cin » i;
-
-    bit = (x » i) & 1;
-
-    cout « "Значение " « i « "-го бита: " « bit « endl;
-
-    return 0;
+int main() {
+    unsigned int x;
+    short i;
+    std::cin >> x >> i;
+    std::cout << ((~(~x | ~(1 << i))) >> i);
 }

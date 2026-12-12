@@ -1,20 +1,14 @@
+//Написать программу, которая по полученным площади основания S (целое, 0<S<100) и высоте h (целое, 0<h<100), вычисляет объем пирамиды.
 #include <iostream>
+
 using namespace std;
 
-int main()
-{
-    int S, h;
-    double V;
+int main() {
+    int s, h;
+    cin >> s >> h;
 
-    cout « "Введите площадь основания S: ";
-    cin » S;
-
-    cout « "Введите высоту h: ";
-    cin » h;
-
-    V = (S * h) / 3.0;
-
-    cout « "Объем пирамиды V = " « V « endl;
+    double v = (s * h) / 3.0;
+    cout << v << endl;
 
     return 0;
 }
